@@ -1,1 +1,1 @@
-
+All experimental design choices, data entries, calculations, and written analysis/conclusions are my own work. DOE Workbench was used to generate the designs, run statistical analyses, and export plot PNGs, report PDFs, and .doe.json files, while Claude and AI assistance were used to verify my work and aid in the visual/layout design of the sheets.
